@@ -95,4 +95,5 @@ Comando:git commit -m "Mensagem descritiva sobre as mudanças".
    código local e o remoto) antes de enviar suas modificações.
 
    * Manter o histórico atualizado : Você também atualiza o histórico do projeto com compromissos e mudanças feitas por outros, o que facilita a 
-   navegação no histórico de mudanças e o entendimento do progresso do projeto.
+   navegação no histórico de mudanças e o entendimento do progresso do projeto.  
+**COMANDO:git pull origin main**
