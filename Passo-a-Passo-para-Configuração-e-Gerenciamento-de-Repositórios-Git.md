@@ -83,12 +83,16 @@ Comando:git commit -m "Mensagem descritiva sobre as mudanças".
   * Mensagens de Commit: É importante escrever mensagens de commit claras e informativas. Uma boa mensagem ajuda a entender o contexto das mudanças quando você ou outros membros da equipe revisam o histórico do projeto. É uma boa prática seguir um padrão, como começar com um resumo breve e, se necessário, adicionar mais detalhes após uma linha em branco.  
 ### 4.Passo a Passo do Push
 ### 5.PULL
-* Como funciona ogit pull
-* Quando você executa git pull, o Git verifica o repositório remoto vinculado para ver se há novos commits (ou seja, alterações) feitos por você ou por outros colaboradores. Se houver, ele baixa essas alterações e as integra à sua filial atual.
+1. Como funciona ogit pull
+  * Quando você executa git pull, o Git verifica o repositório remoto vinculado para ver se há novos commits (ou seja, alterações) feitos por você ou por 
+  outros colaboradores. Se houver, ele baixa essas alterações e as integra à sua filial atual.
 
 * Por que usar ogit pull
-* Sincronização : Em projetos colaborativos, várias pessoas podem estar fazendo alterações ao mesmo tempo. Usando git pull, você garante que seu repositório local seja sincronizado com o repositório remoto, evitando conflitos e integrando as contribuições de todos.
+   * Sincronização : Em projetos colaborativos, várias pessoas podem estar fazendo alterações ao mesmo tempo. Usando git pull, você garante que seu 
+   repositório local seja sincronizado com o repositório remoto, evitando conflitos e integrando as contribuições de todos.
 
-* Evitar conflitos : Quando você puxa as alterações antes de fazer novos commits, fica mais fácil detectar e resolver conflitos (diferenças entre o código local e o remoto) antes de enviar suas modificações.
+   * Evitar conflitos : Quando você puxa as alterações antes de fazer novos commits, fica mais fácil detectar e resolver conflitos (diferenças entre o 
+   código local e o remoto) antes de enviar suas modificações.
 
-* Manter o histórico atualizado : Você também atualiza o histórico do projeto com compromissos e mudanças feitas por outros, o que facilita a navegação no histórico de mudanças e o entendimento do progresso do projeto.
+   * Manter o histórico atualizado : Você também atualiza o histórico do projeto com compromissos e mudanças feitas por outros, o que facilita a 
+   navegação no histórico de mudanças e o entendimento do progresso do projeto.
