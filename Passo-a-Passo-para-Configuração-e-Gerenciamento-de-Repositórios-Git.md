@@ -87,7 +87,7 @@ Comando:git commit -m "Mensagem descritiva sobre as mudanças".
   * Quando você executa git pull, o Git verifica o repositório remoto vinculado para ver se há novos commits (ou seja, alterações) feitos por você ou por 
   outros colaboradores. Se houver, ele baixa essas alterações e as integra à sua filial atual.
 
-* Por que usar ogit pull
+* Por que usar o git pull(combina dois comandos: git fetche git merge)
    * Sincronização : Em projetos colaborativos, várias pessoas podem estar fazendo alterações ao mesmo tempo. Usando git pull, você garante que seu 
    repositório local seja sincronizado com o repositório remoto, evitando conflitos e integrando as contribuições de todos.
 
