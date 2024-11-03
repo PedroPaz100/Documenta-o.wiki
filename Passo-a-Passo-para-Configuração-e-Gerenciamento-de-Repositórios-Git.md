@@ -8,7 +8,7 @@ Comandos:
 Se você já tem uma pasta com arquivos que deseja enviar para o Git, siga estes passos:
   * No Windows, abra o Explorador de Arquivos e navegue até a pasta desejada.
   * Clique com o botão direito na pasta e selecione "Abrir com Git Bash".
-  * No Git Bash, execute o seguinte **comando:git init**  
+  * No Git Bash, execute o seguinte **comando:git init**
 
 Esse comando cria um novo repositório Git vazio no diretório atual, criando uma pasta oculta chamada .git que contém todos os arquivos de configuração do repositório.
 
