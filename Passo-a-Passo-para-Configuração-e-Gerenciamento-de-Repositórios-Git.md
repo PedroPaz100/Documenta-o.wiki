@@ -61,10 +61,10 @@ Para configurar o SSH, siga estas etapas:
 Agora, sua chave SSH está configurada e associada à sua conta do GitHub.  
 CONFIGURAR CHAVE SSH PARA O GITHUB:(https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 ## Conectar o Repositório Local ao Repositório Remoto  
-  1. Adicione o repositório remoto usando a URL SSH. Copie a URL SSH do seu repositório no GitHub e adicione-a como remoto no seu repositório local.  
+  ### 1. Adicione o repositório remoto usando a URL SSH. Copie a URL SSH do seu repositório no GitHub e adicione-a como remoto no seu repositório local.  
   comando:Git remote add origin "git@github.com:usuario/nome-do-repositorio.git"(substituir pelo seu projeto)  
     * Para verificar se o repositório remoto foi adicionado corretamente, use:git remote -v(ste comando listará as URLs dos repositórios remotos configurados.)
- 3. Adicionar Arquivos ao Repositório.
+ ### 2. Adicionar Arquivos ao Repositório.
 Após inicializar um repositório Git, você precisa adicionar arquivos ao índice de rastreamento do Git antes de poder fazer um commit. O comando git add é usado para preparar os arquivos para o commit.  
 Comando:git add .  
 * Descrição:  
@@ -73,7 +73,7 @@ Comando:git add .
 * Observações:
   * Se você deseja adicionar apenas arquivos específicos ou um diretório específico, pode substituir o . pelo caminho dos arquivos ou diretórios desejados. Por exemplo, git add arquivo.txt ou git add pasta/.
   * Se você quiser remover arquivos do índice (caso tenha adicionado algo por engano), pode usar git reset para desfazer a adição antes de fazer o commit.
- 4.Faça o primeiro commit.
+ ### 4.Faça o primeiro commit.
 Após adicionar os arquivos ao índice com git add, o próximo passo é registrar essas mudanças no repositório Git usando o comando git commit. O commit é uma operação fundamental no Git que cria um ponto de salvamento no histórico do projeto. Cada commit inclui um conjunto de alterações, uma mensagem descritiva e informações sobre o autor e a data.  
 Comando:git commit -m "Mensagem descritiva sobre as mudanças".  
 * Descrição:
