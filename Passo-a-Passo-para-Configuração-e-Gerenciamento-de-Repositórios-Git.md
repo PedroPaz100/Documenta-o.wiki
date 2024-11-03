@@ -73,7 +73,7 @@ Comando:git add .
 * Observações:
   * Se você deseja adicionar apenas arquivos específicos ou um diretório específico, pode substituir o . pelo caminho dos arquivos ou diretórios desejados. Por exemplo, git add arquivo.txt ou git add pasta/.
   * Se você quiser remover arquivos do índice (caso tenha adicionado algo por engano), pode usar git reset para desfazer a adição antes de fazer o commit.
- ### 4.Faça o primeiro commit.
+ ### 3.Faça o primeiro commit.
 Após adicionar os arquivos ao índice com git add, o próximo passo é registrar essas mudanças no repositório Git usando o comando git commit. O commit é uma operação fundamental no Git que cria um ponto de salvamento no histórico do projeto. Cada commit inclui um conjunto de alterações, uma mensagem descritiva e informações sobre o autor e a data.  
 Comando:git commit -m "Mensagem descritiva sobre as mudanças".  
 * Descrição:
