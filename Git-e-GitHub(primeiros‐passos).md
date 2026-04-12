@@ -1,7 +1,5 @@
 #Processos Git e GitHub
 
-Este guia descreve os padrões e comandos para criação, configuração e sincronização de repositórios.
-
 ---
 
 ## 1. Criar um Repositório Local
