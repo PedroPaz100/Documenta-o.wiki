@@ -180,6 +180,11 @@ A passagem do modelo conceitual para o modelo lógico envolve a aplicação de r
 
 Essa etapa conecta a modelagem conceitual à implementação prática em sistemas gerenciadores de banco de dados.
 
+> **Observação:**  
+> Quando estiver mapeando para o banco de dados (Modelo Lógico), lembre-se que:
+> - Relacionamentos **N:N** sempre geram uma nova tabela intermediária  
+> - Relacionamentos **1:N** geralmente levam a uma **chave estrangeira no lado "muitos" (N)**  
+
 ---
 
 # 10. Normalização
